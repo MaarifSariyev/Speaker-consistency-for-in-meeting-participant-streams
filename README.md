@@ -5,6 +5,11 @@ single meeting, using a voice fingerprint built from that participant's own
 earlier turns. No enrollment database, no reference recording, no training.
 CPU-only inference.
 
+**Dataset:** prepared audio, turns and labels (~1.1 GB) are distributed
+separately: https://drive.google.com/file/d/16fls7ry7dZgu4qVCKBIKV2jBJCYcII13/view?usp=sharing
+Metadata is in `dataset_meta/`; `scripts/fetch_ami.py` and
+`scripts/build_dataset.py` reproduce the full set from the AMI mirror.
+
 ## Status
 
 Complete. Three evidence-driven revision rounds, plus two further changes that

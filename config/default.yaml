@@ -1,0 +1,53 @@
+# Defaults for the baseline system. Every knob added in a later revision round
+# is listed here explicitly and switched off, so the baseline is a deliberate
+# configuration rather than an accident of what happened to be implemented.
+
+sample_rate: 16000            # ReDimNet and CAM++ both expect 16 kHz mono
+embedder: redimnet
+embedder_args:
+  model_name: b2              # 4.7M params, 0.90 GMACs -- CPU-friendly
+  train_type: ft_lm           # large-margin finetuned
+  dataset: vox2
+  device: cpu
+  num_threads: 4              # set to the machine's performance-core count
+
+vad:
+  frame_ms: 25
+  hop_ms: 10
+  rel_db: 25.0                # threshold relative to the turn's own 95th pct
+  abs_floor_db: -55.0
+  min_speech_ms: 120
+  min_gap_ms: 120
+
+chunk:
+  window_s: 3.0               # inside ReDimNet's 2 s pretrain / 6 s finetune range
+  hop_s: 1.5
+  min_chunk_s: 1.0
+  concat_speech: true
+
+enroll:
+  min_speech_s: 10.0          # aggregated VAD speech before a fingerprint is usable
+  min_turn_speech_s: 0.7      # below this a turn is skipped, not scored
+  max_enroll_chunks: 24
+  purity_check: false         # round-2 candidate: clean contaminated enrollment
+  purity_min_cos: 0.55
+  adapt_enabled: false        # round-3 candidate: drift adaptation
+  adapt_rate: 0.05
+  adapt_max_mismatch: 0.25
+
+scoring:
+  aggregate: mean             # round-2 experiment: mean vs min vs p10
+  asnorm_enabled: false       # needs a cohort built from dev speakers only
+  asnorm_top_k: 300
+  cohort_path: null
+  calibration_enabled: false  # QMF weights fitted on dev only
+  calibration_weights: {}
+
+policy:
+  threshold: 0.5              # overridden by --threshold
+  cusum_enabled: false        # round-3 candidate: sequential evidence
+  cusum_drift: 0.35
+  cusum_limit: 0.60
+  cusum_reset_on_flag: true
+
+strict_chronology: true       # fail loudly if input turns are out of order

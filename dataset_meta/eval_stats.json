@@ -1,0 +1,71 @@
+{
+  "split": "test",
+  "source_meetings": [
+    "EN2002a",
+    "EN2002b",
+    "EN2002c",
+    "EN2002d",
+    "ES2004a",
+    "ES2004b",
+    "ES2004c",
+    "ES2004d",
+    "IS1009a",
+    "IS1009b",
+    "IS1009c",
+    "IS1009d",
+    "TS3003a",
+    "TS3003b",
+    "TS3003c",
+    "TS3003d"
+  ],
+  "sessions": 62,
+  "turns": 3372,
+  "audio_hours": 4.98,
+  "speakers": [
+    "FEE013",
+    "FEE016",
+    "FEO070",
+    "FEO072",
+    "FIE088",
+    "FIO084",
+    "FIO087",
+    "FIO089",
+    "MEE014",
+    "MEE071",
+    "MEE073",
+    "MEO015",
+    "MTD0010ID",
+    "MTD009PM",
+    "MTD011UID",
+    "MTD012ME"
+  ],
+  "n_speakers": 16,
+  "participants": 163,
+  "participants_with_change": 49,
+  "events_total": 116,
+  "events_by_class": {
+    "constructed_within_session": 34,
+    "constructed_cross_session": 10,
+    "genuine_shared_device": 72
+  },
+  "impostor_turns_by_class": {
+    "constructed_cross_session": 120,
+    "constructed_within_session": 279,
+    "genuine_shared_device": 123,
+    "same_speaker_only": 0
+  },
+  "same_speaker_turns_by_class": {
+    "constructed_cross_session": 594,
+    "constructed_within_session": 1372,
+    "genuine_shared_device": 49,
+    "same_speaker_only": 835
+  },
+  "same_speaker_turns_total": 2850,
+  "impostor_turns_total": 522,
+  "sample_rates": [
+    16000,
+    48000
+  ],
+  "median_turn_s": 2.76,
+  "turns_under_1s": 800
+}

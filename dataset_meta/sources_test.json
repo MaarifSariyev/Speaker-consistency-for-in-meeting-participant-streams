@@ -1,0 +1,137 @@
+{
+  "split": "test",
+  "licence": "CC BY 4.0",
+  "citation": "J. Carletta et al., The AMI Meeting Corpus: A pre-announcement, MLMI 2005",
+  "reference_source": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master",
+  "audio_source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus",
+  "meetings": {
+    "IS1009a": {
+      "rttm": "data/raw/refs/test/IS1009a.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/IS1009a.rttm",
+      "mix": "data/raw/amicorpus/IS1009a/audio/IS1009a.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009a/audio/IS1009a.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/IS1009a/audio/IS1009a.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009a/audio/IS1009a.Array1-01.wav"
+    },
+    "IS1009b": {
+      "rttm": "data/raw/refs/test/IS1009b.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/IS1009b.rttm",
+      "mix": "data/raw/amicorpus/IS1009b/audio/IS1009b.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009b/audio/IS1009b.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/IS1009b/audio/IS1009b.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009b/audio/IS1009b.Array1-01.wav"
+    },
+    "IS1009c": {
+      "rttm": "data/raw/refs/test/IS1009c.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/IS1009c.rttm",
+      "mix": "data/raw/amicorpus/IS1009c/audio/IS1009c.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009c/audio/IS1009c.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/IS1009c/audio/IS1009c.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009c/audio/IS1009c.Array1-01.wav"
+    },
+    "IS1009d": {
+      "rttm": "data/raw/refs/test/IS1009d.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/IS1009d.rttm",
+      "mix": "data/raw/amicorpus/IS1009d/audio/IS1009d.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009d/audio/IS1009d.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/IS1009d/audio/IS1009d.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009d/audio/IS1009d.Array1-01.wav"
+    },
+    "ES2004a": {
+      "rttm": "data/raw/refs/test/ES2004a.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/ES2004a.rttm",
+      "mix": "data/raw/amicorpus/ES2004a/audio/ES2004a.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004a/audio/ES2004a.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/ES2004a/audio/ES2004a.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004a/audio/ES2004a.Array1-01.wav"
+    },
+    "ES2004b": {
+      "rttm": "data/raw/refs/test/ES2004b.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/ES2004b.rttm",
+      "mix": "data/raw/amicorpus/ES2004b/audio/ES2004b.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004b/audio/ES2004b.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/ES2004b/audio/ES2004b.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004b/audio/ES2004b.Array1-01.wav"
+    },
+    "ES2004c": {
+      "rttm": "data/raw/refs/test/ES2004c.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/ES2004c.rttm",
+      "mix": "data/raw/amicorpus/ES2004c/audio/ES2004c.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004c/audio/ES2004c.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/ES2004c/audio/ES2004c.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004c/audio/ES2004c.Array1-01.wav"
+    },
+    "ES2004d": {
+      "rttm": "data/raw/refs/test/ES2004d.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/ES2004d.rttm",
+      "mix": "data/raw/amicorpus/ES2004d/audio/ES2004d.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004d/audio/ES2004d.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/ES2004d/audio/ES2004d.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004d/audio/ES2004d.Array1-01.wav"
+    },
+    "TS3003a": {
+      "rttm": "data/raw/refs/test/TS3003a.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/TS3003a.rttm",
+      "mix": "data/raw/amicorpus/TS3003a/audio/TS3003a.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003a/audio/TS3003a.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/TS3003a/audio/TS3003a.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003a/audio/TS3003a.Array1-01.wav"
+    },
+    "TS3003b": {
+      "rttm": "data/raw/refs/test/TS3003b.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/TS3003b.rttm",
+      "mix": "data/raw/amicorpus/TS3003b/audio/TS3003b.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003b/audio/TS3003b.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/TS3003b/audio/TS3003b.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003b/audio/TS3003b.Array1-01.wav"
+    },
+    "TS3003c": {
+      "rttm": "data/raw/refs/test/TS3003c.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/TS3003c.rttm",
+      "mix": "data/raw/amicorpus/TS3003c/audio/TS3003c.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003c/audio/TS3003c.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/TS3003c/audio/TS3003c.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003c/audio/TS3003c.Array1-01.wav"
+    },
+    "TS3003d": {
+      "rttm": "data/raw/refs/test/TS3003d.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/TS3003d.rttm",
+      "mix": "data/raw/amicorpus/TS3003d/audio/TS3003d.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003d/audio/TS3003d.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/TS3003d/audio/TS3003d.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003d/audio/TS3003d.Array1-01.wav"
+    },
+    "EN2002a": {
+      "rttm": "data/raw/refs/test/EN2002a.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/EN2002a.rttm",
+      "mix": "data/raw/amicorpus/EN2002a/audio/EN2002a.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002a/audio/EN2002a.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/EN2002a/audio/EN2002a.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002a/audio/EN2002a.Array1-01.wav"
+    },
+    "EN2002b": {
+      "rttm": "data/raw/refs/test/EN2002b.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/EN2002b.rttm",
+      "mix": "data/raw/amicorpus/EN2002b/audio/EN2002b.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002b/audio/EN2002b.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/EN2002b/audio/EN2002b.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002b/audio/EN2002b.Array1-01.wav"
+    },
+    "EN2002c": {
+      "rttm": "data/raw/refs/test/EN2002c.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/EN2002c.rttm",
+      "mix": "data/raw/amicorpus/EN2002c/audio/EN2002c.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002c/audio/EN2002c.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/EN2002c/audio/EN2002c.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002c/audio/EN2002c.Array1-01.wav"
+    },
+    "EN2002d": {
+      "rttm": "data/raw/refs/test/EN2002d.rttm",
+      "rttm_url": "https://raw.githubusercontent.com/BUTSpeechFIT/AMI-diarization-setup/master/only_words/rttms/test/EN2002d.rttm",
+      "mix": "data/raw/amicorpus/EN2002d/audio/EN2002d.Mix-Headset.wav",
+      "mix_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002d/audio/EN2002d.Mix-Headset.wav",
+      "sdm": "data/raw/amicorpus/EN2002d/audio/EN2002d.Array1-01.wav",
+      "sdm_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002d/audio/EN2002d.Array1-01.wav"
+    }
+  }
+}

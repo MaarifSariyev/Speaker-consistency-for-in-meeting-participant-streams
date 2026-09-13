@@ -1,0 +1,47 @@
+sample_rate: 16000
+embedder: redimnet
+embedder_args:
+  model_name: b2
+  train_type: ft_lm
+  dataset: vox2
+  device: cpu
+  num_threads: 4
+vad:
+  frame_ms: 25
+  hop_ms: 10
+  rel_db: 25.0
+  abs_floor_db: -55.0
+  min_speech_ms: 120
+  min_gap_ms: 120
+chunk:
+  window_s: 3.0
+  hop_s: 1.5
+  min_chunk_s: 1.0
+  concat_speech: true
+enroll:
+  min_speech_s: 10.0
+  min_turn_speech_s: 0.7
+  max_enroll_chunks: 24
+  purity_check: false
+  purity_min_cos: 0.55
+  adapt_enabled: false
+  adapt_rate: 0.05
+  adapt_max_mismatch: 0.25
+scoring:
+  aggregate: mean
+  asnorm_enabled: false
+  asnorm_top_k: 300
+  cohort_path: null
+  calibration_enabled: true
+  calibration_weights:
+    bias: -1.481228
+    score: 11.3318
+    overlap: 2.212037
+    log_speech_s: -0.908333
+policy:
+  threshold: 0.80
+  cusum_enabled: true
+  cusum_drift: 0.30
+  cusum_limit: 0.75
+  cusum_reset_on_flag: true
+strict_chronology: true
